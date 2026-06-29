@@ -6,6 +6,9 @@ public class AplicacionJava {
     public static void main(String[] args) {
         // TODO code application logic here
         System.out.println("Hola mundo");
+
+        for(int i=1; i <= 10; i++)
+            System.out.println(i);
     }
     
 }
